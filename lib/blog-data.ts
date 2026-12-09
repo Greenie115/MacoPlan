@@ -24,6 +24,59 @@ const TEAM_IMAGE =
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'carnivore-diet-vs-high-protein-macros-for-lifters',
+    title: 'Carnivore Diet vs. High-Protein Macro Tracking: Which Actually Builds More Muscle?',
+    seoTitle: 'Carnivore Diet vs. High-Protein Macros for Lifters',
+    excerpt: "The carnivore diet promises simplicity: eat meat, skip the math. Here's an honest look at how it stacks up against tracking macros for a lifter trying to build muscle, stay lean, and still have a social life.",
+    content: `
+      <p>Carnivore shows up in a lifter's feed with a simple pitch: steak, eggs, and salt, no counting, no plateau. It's an appealing offer after months of weighing rice to the gram, and it isn't a fringe idea anymore, enough lifters have tried a carnivore block that it's worth a straight comparison against the approach most of this site is built around, tracking macros with a flexible, food-inclusive diet. Neither one is the "right" way to eat. They solve different problems, and the honest answer is that each wins on specific axes while losing on others.</p>
+
+      <h2>What Each Approach Actually Looks Like</h2>
+      <p>Carnivore strips the diet down to animal products: beef, pork, poultry, fish, eggs, and often dairy, with everything plant-based removed. There's no macro target in the traditional sense, the implicit rule is eat meat until full, and protein and fat intake end up wherever appetite and food choice land you. Most carnivore eaters report naturally landing somewhere around 150 to 250g of protein a day on red meat alone, simply because meat is dense enough that normal portions get you there without trying.</p>
+      <p>Macro tracking, the approach behind every plan <a href="https://macroplan.app">MacroPlan</a> builds, works backward from a target instead of a food list. You calculate a protein, carb, and fat number based on your bodyweight and goal, then eat whatever combination of foods hits it, chicken and rice, a carnivore-style ribeye and eggs, a vegetarian bowl of tofu and quinoa, it doesn't matter as long as the numbers land. Our <a href="/blog/ultimate-guide-to-flexible-dieting">guide to flexible dieting</a> covers the mechanics in full, but the short version is that the diet is the target, not the ingredient list.</p>
+
+      <h2>Where Carnivore Genuinely Wins</h2>
+      <p>Decision fatigue is real, and carnivore removes almost all of it. There's no weighing, no app, no "does this fit my fat for the day" calculation at a restaurant, just protein and salt. For someone who has bounced off tracking three times because the logging itself became the thing they quit over, a season of carnivore can be a legitimate reset: appetite tends to drop on an all-meat diet because protein and fat are both highly satiating, which makes a deficit easier to hold without consciously restricting.</p>
+      <p>Protein intake is also close to automatic. Hitting 1.6 to 2.2g per kg (0.7 to 1g per lb) of bodyweight, the range most hypertrophy research points to, takes real effort on a mixed diet and happens almost by accident on carnivore, since meat is one of the few foods dense enough in protein to get there without volume eating. If the only metric that mattered for muscle growth was protein intake, carnivore would be a clean win.</p>
+
+      <h2>Where It Falls Apart for a Lifter</h2>
+      <p>Protein isn't the only metric that matters, and this is where carnivore runs into trouble. Carbohydrates are the body's preferred fuel for the kind of high-intensity training that drives hypertrophy, and glycogen, the stored form of carbs in muscle, directly supports training volume. Cut carbs to near zero and most lifters see a real drop in the number of hard sets they can grind out in a session within two to three weeks, even if protein and calories stay identical. Fewer hard sets over months means less total training stimulus, which is the actual driver of long-term muscle growth, not protein intake in isolation.</p>
+      <p>Fiber is the other casualty, and it's a bigger problem than people expect going in. A diet with zero plant matter removes essentially all dietary fiber, and our <a href="/blog/fiber-on-a-high-protein-diet">guide to fiber on a high-protein diet</a> goes into why that matters beyond digestion, fiber feeds the gut bacteria that influence everything from satiety signaling to nutrient absorption. Most carnivore eaters report the first two to three weeks going fine before constipation or digestive discomfort shows up, right around when gut bacteria that relied on fiber start to decline. Micronutrients follow a similar pattern: carnivore covers B12, iron, and zinc well, since organ meat and red meat are dense sources, but it leaves a real gap in vitamin C, magnesium, and potassium that a varied diet fills without effort, a gap our <a href="/blog/micronutrients-on-a-cut-what-lifters-run-low-on">guide to micronutrients on a cut</a> breaks down food source by food source.</p>
+
+      <blockquote>Carnivore solves adherence by removing choice. Macro tracking solves performance by keeping the fuel your training actually needs. A lifter chasing both strength and leanness usually needs the second one more.</blockquote>
+
+      <h2>The Social and Practical Cost</h2>
+      <p>This is the part carnivore advocates undersell. A diet with no bread, no rice, no fruit, and no vegetables works fine solo at home and becomes genuinely difficult the moment life involves other people: a birthday dinner, a work lunch, a partner who cooks. Macro tracking has the opposite property. Because the target is a number, not an ingredient list, a flexible dieter can eat at any restaurant, order what the table is ordering, and still land close to their numbers by estimating portions, the same skill covered in our <a href="/blog/eating-out-on-a-cut-restaurant-guide-for-lifters">restaurant guide for lifters</a>. That flexibility is a meaningful part of why macro tracking tends to stick for years where strict elimination diets tend to run for a season and get abandoned.</p>
+      <p>Cost is worth a mention too. Carnivore run almost entirely on red meat gets expensive fast compared to a macro-tracked diet that can lean on rice, beans, chicken thighs, and eggs to hit the same protein target for a fraction of the grocery bill, a gap our <a href="/blog/high-protein-diet-on-a-budget">guide to high-protein eating on a budget</a> lays out in actual dollar terms.</p>
+
+      <h2>So Which One Should a Lifter Actually Use?</h2>
+      <p>If the goal is a short reset, two to four weeks, to kill sugar cravings and rebuild appetite control after a period of loose eating, carnivore can do that job well and the fiber and carb downsides are unlikely to bite in a window that short. If the goal is building muscle and strength over a training block that lasts months, the carbohydrate restriction becomes a real limiter on training volume, and that's the scenario where tracking macros with a varied, food-inclusive diet consistently wins, not because carnivore is unhealthy, but because it's solving a different problem than the one a hypertrophy-focused lifter actually has.</p>
+      <p>The two approaches aren't even mutually exclusive for most people. A lifter can run a carnivore-leaning cut for a few weeks to reset appetite, then shift back to a macro-tracked structure once training volume matters more than simplicity. What doesn't work well is treating carnivore as a permanent strategy through a serious hypertrophy phase and expecting the same training output as someone eating enough carbs to actually fuel it.</p>
+      <p>Anyone managing a medical condition, or already dealing with digestive issues, should talk to a doctor or dietitian before cutting out entire food groups for an extended period, since individual responses vary more than any blog post can account for.</p>
+
+      <h2>FAQ</h2>
+      <h3>Can you build muscle on a carnivore diet?</h3>
+      <p>Yes, protein intake alone usually supports muscle growth, but most lifters find their training volume drops without carbohydrates to fuel high-intensity sets, which can blunt longer-term gains compared to a diet that includes carbs at a level that supports training.</p>
+      <h3>Is carnivore better than counting macros for fat loss?</h3>
+      <p>Carnivore often makes a deficit easier to hold because appetite drops on a high-protein, high-fat diet with little variety. Macro tracking achieves the same deficit with more food flexibility, which tends to matter more over months than the first few easy weeks.</p>
+      <h3>How long is it safe to do carnivore?</h3>
+      <p>There's no universal answer, but most of the fiber and micronutrient gaps discussed above tend to show up after the first few weeks rather than immediately. A short, defined block with a plan to reintroduce other foods is a more common approach among lifters than an indefinite carnivore diet.</p>
+      <h3>Do I have to choose one approach permanently?</h3>
+      <p>No. Many lifters cycle a short carnivore-style reset into a broader macro-tracked year, using it for appetite control rather than as a permanent framework.</p>
+
+      <p>If tracking sounds like the right fit but the math feels like a chore, that's the actual problem MacroPlan solves. <a href="https://macroplan.app/signup">Generate your free meal plan →</a> and get a batch-cooked week built around your exact protein, carb, and fat targets, no spreadsheet required.</p>
+    `,
+    author: TEAM_AUTHOR,
+    authorBio: TEAM_BIO,
+    authorImage: TEAM_IMAGE,
+    date: 'December 9, 2026',
+    readTime: '8 min read',
+    image: 'https://images.unsplash.com/photo-1775481391371-fab83ed296e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MjU2MDR8MHwxfHNlYXJjaHwzfHxncmlsbGVkJTIwc3RlYWslMjBwcm90ZWluJTIwcGxhdGV8ZW58MXwwfHx8MTc5NjgxNTIzMXww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageCredit: 'Photo by Bobbi Wu on Unsplash',
+    imageCreditUrl: 'https://unsplash.com/@bobbiwu?utm_source=MacroPlan&utm_medium=referral',
+    category: 'Nutrition'
+  },
+  {
     slug: 'meal-prep-smells-fridge-lunch-bag-fix',
     title: 'Meal Prep Smells: How to Stop Your Fridge, Lunch Bag, and Gym Bag From Reeking',
     seoTitle: 'Meal Prep Smells: How to Stop the Fridge and Lunch Bag Reek',
