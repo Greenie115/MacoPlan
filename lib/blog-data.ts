@@ -24,6 +24,70 @@ const TEAM_IMAGE =
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'meal-prep-for-college-students-dorm-macros',
+    title: 'Meal Prep for College Students: Hitting Your Macros With Just a Dorm Fridge and Microwave',
+    seoTitle: 'Meal Prep for College Students: Dorm Macro Guide',
+    excerpt: "No stove, no oven, and a fridge the size of a nightstand. Here's how to actually hit your protein and macro targets as a lifter living in a dorm.",
+    content: `
+      <p>A dorm room is probably the worst kitchen a lifter will ever have to work with, and it still has to produce enough protein to support training. The mini fridge holds about four days of food if you're generous with stacking, the only heat source is a shared microwave down the hall, and a roommate's leftover pad thai has already claimed half the freezer. None of that is a reason to give up on hitting macros for the semester. It's a constraint, and constraints just change which foods and which prep method actually work, not whether tracking is possible at all.</p>
+
+      <p>Most of the advice aimed at lifters assumes a real kitchen: a stove, an oven, a fridge that holds a week of chicken thighs. College strips all of that away, and trying to force a full meal-prep Sunday into a dorm setup is usually what makes students quit tracking by week three. The fix isn't more discipline. It's a different set of tools and a shorter prep cycle that actually fits the space you have.</p>
+
+      <h2>The Real Constraints, and Why They Matter</h2>
+      <p>A standard dorm mini fridge runs somewhere between 1.7 and 4.5 cubic feet, compared to roughly 18 to 20 cubic feet for a full-size kitchen fridge. That's not a small gap. It means batch cooking five days of chicken and rice the way a typical meal-prep guide suggests simply won't fit, even before a roommate's drinks and snacks take up their half. The freezer compartment, if there is one, is usually just large enough for a few frozen meals and an ice tray, which rules out the long-term bulk freezing that makes big batch cooking worth the effort.</p>
+      <p>Heat is the second wall. A shared kitchen down the hall, if your dorm even has one, usually means a wait, a sign-up sheet, or cookware that mysteriously disappears every few weeks. A microwave is reliably available and genuinely underrated as a cooking tool, not just a reheating one, but it changes what's realistic to cook from scratch versus what should arrive already prepared. Our <a href="/blog/one-pan-meal-prep-small-kitchen">guide to one-pan meal prep for small kitchens</a> covers a lot of the same mindset shift, just for apartment-sized kitchens rather than a room with no stove at all.</p>
+      <p>Budget is the third constraint, and it compounds the other two. A full meal plan built on fresh meat and produce assumes grocery runs and storage space that a lot of students don't have, on top of a food budget that's already stretched by tuition and books. The good news is that hitting protein on a tight budget has very little to do with a full kitchen. It has to do with picking foods that are cheap, shelf-stable or freezer-stable in small portions, and don't need much more than hot water or a microwave to become a meal, which our <a href="/blog/high-protein-diet-on-a-budget">guide to high-protein eating on a budget</a> breaks down in actual dollar terms.</p>
+
+      <h2>What Actually Fits a Dorm Fridge</h2>
+      <p>The foods that work best in a mini fridge share three traits: they're protein-dense per gram so a small portion still counts for something, they survive a few days without turning into a smell problem, and they don't need a stove to finish. Rotisserie chicken from a grocery deli counter is one of the best dorm proteins that exists, since it's already cooked, keeps for three to four days refrigerated, and can be shredded cold into a wrap or microwaved in under two minutes. Greek yogurt and cottage cheese do the same job for a cold, no-cook option, and both hold up fine in a small fridge without taking much space, a comparison our <a href="/blog/cottage-cheese-vs-greek-yogurt-protein">cottage cheese vs. Greek yogurt breakdown</a> covers in more depth if you're deciding which to stock.</p>
+      <p>Microwaveable rice pouches and pre-cooked lentil packs solve the carb side without needing a pot, and canned tuna, canned chicken, and tinned beans don't need the fridge at all until they're opened, which matters when shelf space is the scarcer resource than fridge space. Protein powder earns its keep here more than almost anywhere else, since a scoop in a shaker bottle with water or milk adds 20 to 25 grams of protein with zero cooking and almost no storage footprint. Eggs are the one fresh item worth the fridge space they take up: a few hardboiled eggs made in a shared kitchen once a week keep for about a week refrigerated and need nothing but a microwave or your hands to eat.</p>
+      <p>A short list of what to actually keep stocked, rather than trying to build full recipes:</p>
+      <ul>
+        <li>Rotisserie or pre-cooked chicken strips, used within three to four days</li>
+        <li>Greek yogurt, cottage cheese, and a few hardboiled eggs for no-cook protein</li>
+        <li>Microwaveable rice or lentil pouches for the carb side</li>
+        <li>Canned tuna, chicken, or beans as a backup that doesn't depend on fridge space</li>
+        <li>Protein powder for the days nothing else is convenient</li>
+      </ul>
+
+      <h2>A Prep Cycle That Actually Fits a Dorm</h2>
+      <p>The Sunday-batch-cook model doesn't translate well to a dorm, both because of fridge size and because a shared microwave can't run five meals at once the way an oven can. A shorter, rolling prep cycle works better: buy and portion protein every two to three days instead of once a week, and keep carbs and sauces as shelf-stable backups that don't depend on fresh buying at all. This mirrors the approach in our <a href="/blog/meal-prep-without-a-kitchen-scale">guide to meal prepping without a kitchen scale</a>, where the goal is close-enough portioning with tools you already have rather than a perfectly engineered batch that falls apart the moment your setup changes.</p>
+      <p>If your dorm has a kitchen at all, even a shared one with a single stovetop, treat it as a once-or-twice-a-week event rather than a daily stop. Cook a large batch of something simple like ground turkey or a tray of chicken thighs when you do get access, then store it in whatever fridge space you can claim and supplement with microwave and no-cook options on the days the kitchen isn't free. That hybrid, part real cooking when you can get it, part microwave and cold protein when you can't, tends to survive a full semester better than a plan that assumes daily kitchen access you don't actually have.</p>
+
+      <h2>Cafeteria Swipes Aren't the Enemy</h2>
+      <p>A lot of students assume dining hall food and macro tracking don't mix, and that's usually because the dining hall gets treated as an all-you-can-eat free-for-all instead of a buffet with a protein station. Most dining halls have a grill or protein station with grilled chicken, eggs, or a similar lean option available at most meals, and pairing that with a reasonable scoop of rice or potatoes from the same line gets most of the way to a tracked meal without cooking anything yourself. The skill that matters here is portion estimation by eye rather than precision weighing, the same skill covered in our <a href="/blog/eating-out-on-a-cut-restaurant-guide-for-lifters">restaurant guide for lifters</a>, since a dining hall functions a lot like a buffet-style restaurant for tracking purposes.</p>
+      <p>Where dining hall swipes actually help is consistency. Showing up to the same station for the same base meal, grilled protein plus a carb plus vegetables, removes a lot of the decision fatigue that derails tracking in a dorm room with limited food on hand. It's not a replacement for stocking your own mini fridge, but it's a legitimate source of a large chunk of daily protein that costs nothing extra if the meal plan is already paid for.</p>
+
+      <h2>Keeping the Grocery Run Small and Useful</h2>
+      <p>Without a car or a full kitchen, grocery trips tend to be infrequent and have to count. A short, repeatable list beats an ambitious one that half spoils before it gets used. Our <a href="/blog/weekly-grocery-list-for-lifters-high-protein-template">weekly grocery list template for lifters</a> is built around a full kitchen, but the same underlying logic, buy proteins and carbs that stretch across several meals rather than single-use ingredients, applies just as well scaled down to what fits in a mini fridge and a desk drawer. A roommate splitting the cost and the fridge space on staples like eggs or yogurt can also stretch a tight budget further than shopping entirely solo.</p>
+
+      <blockquote>You don't need a kitchen to hit your macros in college. You need three or four protein sources that survive a mini fridge, a microwave you're not afraid to use for actual meals, and a dining hall strategy that treats the protein station as the main event.</blockquote>
+
+      <p>None of this requires giving up flexibility either. A dorm setup is a real constraint, but the underlying approach, pick a protein and carb target, then find whatever food fits that target with the tools available, is the same one covered on <a href="https://macroplan.app">MacroPlan</a> for any kitchen, full-sized or otherwise.</p>
+
+      <h2>FAQ</h2>
+      <h3>Can you build muscle without a kitchen in your dorm?</h3>
+      <p>Yes. Muscle growth depends on hitting protein and calorie targets consistently, not on how the food was cooked. Rotisserie chicken, Greek yogurt, protein powder, dining hall protein stations, and microwaveable staples can cover protein needs just as well as a home-cooked meal.</p>
+      <h3>How do I hit 150+ grams of protein a day with just a mini fridge?</h3>
+      <p>Spread it across several dense, low-prep sources rather than trying to hit it from one meal. A shake in the morning, a dining hall lunch built around the grill station, and a dinner of rotisserie chicken or canned tuna with a microwave rice pouch can realistically add up to 150 grams or more without any stovetop cooking.</p>
+      <h3>What if my dorm doesn't allow a mini fridge or microwave?</h3>
+      <p>Lean harder on shelf-stable options: protein powder, tuna and chicken pouches, jerky, and nut butters all survive at room temperature, paired with dining hall meals for the fresher side of your macros.</p>
+      <h3>Is it worth buying a kitchen scale for a dorm room?</h3>
+      <p>A small scale takes up little space and helps with portioning dense foods like rice or peanut butter, but it's not required. Estimating by eye, using pre-portioned pouches, and tracking consistently gets most students close enough to their targets.</p>
+
+      <p>If stocking a mini fridge around a real macro target sounds easier with a plan already built for you, that's exactly what MacroPlan does. <a href="https://macroplan.app/signup">Generate your free meal plan →</a> and get protein, carb, and fat targets mapped to food that actually survives a dorm room.</p>
+    `,
+    author: TEAM_AUTHOR,
+    authorBio: TEAM_BIO,
+    authorImage: TEAM_IMAGE,
+    date: 'December 10, 2026',
+    readTime: '8 min read',
+    image: 'https://images.unsplash.com/photo-1585166444143-547b97c8b5d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MjU2MDR8MHwxfHNlYXJjaHwxfHx0dXBwZXJ3YXJlJTIwbWVhbCUyMHByZXAlMjByaWNlJTIwYnJvY2NvbGl8ZW58MXwwfHx8MTc5NjkwMzA4Mnww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageCredit: 'Photo by Andrew Valdivia on Unsplash',
+    imageCreditUrl: 'https://unsplash.com/@donovan_valdivia?utm_source=MacroPlan&utm_medium=referral',
+    category: 'Meal Prep'
+  },
+  {
     slug: 'carnivore-diet-vs-high-protein-macros-for-lifters',
     title: 'Carnivore Diet vs. High-Protein Macro Tracking: Which Actually Builds More Muscle?',
     seoTitle: 'Carnivore Diet vs. High-Protein Macros for Lifters',
