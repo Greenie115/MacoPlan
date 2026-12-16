@@ -24,6 +24,63 @@ const TEAM_IMAGE =
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'winter-cold-weather-appetite-macros-for-lifters',
+    title: 'Why Winter Makes You Hungrier (And How to Keep Your Macros Under Control)',
+    seoTitle: 'Winter Appetite and Macros: A Lifter\'s Guide',
+    excerpt: "Cold weather doesn't just change what you wear to the gym. It changes how hungry you are, how much you move without noticing, and how easy it is to blow past your targets. Here's what's actually happening and what to do about it.",
+    content: `
+      <p>Something shifts every December. The same calorie target that felt easy to hit in July starts to feel tight, snacks that used to be skippable start to feel necessary, and by 8 p.m. you're standing in front of the fridge for the third time even though dinner was two hours ago. It's not a willpower problem. It's a predictable, well-documented shift in how your body regulates hunger and energy output once the temperature drops and the days get shorter, and it hits lifters especially hard because training itself gets harder to fit in and recover from in the cold.</p>
+
+      <p>None of this means winter has to wreck a cut or quietly turn a maintenance phase into a slow bulk. It means the targets that worked in warmer months need a few deliberate adjustments, and the hunger itself needs to be understood rather than fought with pure discipline.</p>
+
+      <h2>Why Cold Weather Actually Increases Appetite</h2>
+      <p>The body spends real energy keeping its core temperature stable, a process called thermogenesis, and in cold conditions that cost goes up. Shivering alone can burn a meaningful amount of energy per hour, and even without visible shivering, the body increases heat production through brown fat activity and small, constant muscle tension. That added energy expenditure doesn't go unnoticed by the systems that regulate hunger. Ghrelin, the hormone that signals hunger, tends to rise more readily in cold conditions, and the drive to eat calorie-dense food specifically, not just more food in general, becomes stronger. This is the same mechanism that makes a bowl of oatmeal sound appealing in January in a way it rarely does in July.</p>
+      <p>Shorter daylight plays a separate but overlapping role. Less sunlight exposure is linked to lower serotonin production, and comfort eating, particularly reaching for refined carbs and fat, is a well-studied response to that dip. Combine a legitimate increase in energy need from staying warm with a mood-driven pull toward dense, palatable food, and the result is a hunger signal that feels stronger and harder to argue with than it did a few months earlier, even if your training volume hasn't changed at all.</p>
+
+      <h2>The NEAT Drop Nobody Accounts For</h2>
+      <p>The bigger, quieter shift is on the output side. Non-exercise activity thermogenesis, or NEAT, covers everything from walking to the car to fidgeting at a desk, and it can swing by several hundred calories a day without a person noticing. Cold weather crushes it. Walks get shorter or get replaced by driving, outdoor errands get compressed into one trip instead of three, and the general fidgeting and pacing that happens more in warm weather drops off almost entirely once staying inside becomes the default. Our <a href="/blog/neat-calories-burned-without-exercise">guide to NEAT</a> covers this mechanism in more detail, but the winter version of it is specific: a lifter who was unknowingly burning an extra 300 to 400 calories a day from casual movement in summer can lose most of that without changing a single thing about their actual training.</p>
+      <p>That's the part that makes winter weight gain so confusing to a lot of people. The food log might look identical to October, training might even be more consistent, and the scale still creeps up, because the invisible 300 calories of daily movement quietly disappeared along with the warm weather that made walking around outside pleasant instead of miserable.</p>
+
+      <h2>Does Being Cold Actually Burn More Calories?</h2>
+      <p>This is the claim worth checking before it talks anyone into eating more than they should. It's true that shivering and non-shivering thermogenesis both cost energy, and controlled studies have measured a real increase in resting energy expenditure in cold-exposed subjects. But the effect that matters in a lab, measured in a temperature-controlled chamber with someone sitting in light clothing, is a lot smaller once you account for how most people actually experience winter: bundled in layers, inside a heated building for the vast majority of the day, and only briefly exposed to real cold on the walk to the car. The honest version is that being cold burns a modest amount of extra energy during actual cold exposure, and that effect is almost always smaller than the NEAT lost from moving around less. Treating "it's cold outside" as license for an extra few hundred calories a day is the kind of math that quietly adds up to unwanted weight gain by March.</p>
+
+      <h2>What to Actually Adjust</h2>
+      <p>The fix isn't to fight the hunger with more restriction, which usually backfires by February. It's to recalculate what your maintenance actually looks like right now, since the number that was accurate in September may no longer reflect how much you're moving. Our <a href="/blog/how-to-calculate-your-tdee-as-a-lifter">guide to calculating TDEE as a lifter</a> is worth revisiting seasonally, not just once, because activity level isn't a fixed input, it's one that genuinely shifts with the weather.</p>
+      <p>Protein should stay non-negotiable regardless of season, since it's the macro doing the most work for satiety, and the stronger hunger signals winter produces are easier to manage when protein targets are already being hit at every meal rather than backloaded to dinner. If the extra hunger is concentrated in the evening, which is common once daylight fades by late afternoon, a higher-protein, higher-fiber dinner tends to blunt the nighttime fridge trips better than trying to white-knuckle through them. A short list of what actually moves the needle in winter, rather than a dozen vague tips:</p>
+      <ul>
+        <li>Recalculate maintenance calories if daily movement has visibly dropped, rather than assuming last season's number still holds</li>
+        <li>Build one deliberate walk or active block into the day to replace the NEAT that disappeared with warm-weather errands</li>
+        <li>Keep protein and fiber high at the meal where hunger spikes hardest, usually evening, instead of spreading willpower thin across the whole day</li>
+      </ul>
+      <p>None of this requires a strict diet mentality. It requires treating winter as its own season with its own numbers, the same way a lot of lifters already do for <a href="/blog/holiday-eating-for-lifters-thanksgiving-christmas-macros">the holiday stretch specifically</a>, just extended across the whole cold season rather than just two weeks of it.</p>
+
+      <blockquote>Winter hunger is real and physiological, not a discipline failure. The fix is recalculating your numbers for the season you're actually in, not fighting a stronger signal with the same old targets.</blockquote>
+
+      <p>Training itself deserves a mention too. Cold muscles take longer to warm up, recovery can feel slower when sleep quality dips alongside shorter days, and a lot of lifters quietly reduce training intensity in winter without adjusting intake to match. If sessions have gotten shorter or lighter, that's one more reason the old calorie target might no longer fit, and it's worth being honest about rather than assuming training volume has stayed constant just because the sessions are still happening on the calendar.</p>
+
+      <h2>FAQ</h2>
+      <h3>Does cold weather really burn significant extra calories?</h3>
+      <p>A small amount, mostly from shivering and non-shivering thermogenesis during actual cold exposure. For most people spending the bulk of their day in heated spaces, this effect is modest and usually smaller than the calories lost from reduced NEAT, so it's not a reliable excuse to eat more.</p>
+      <h3>Why am I so much hungrier in winter even though my training hasn't changed?</h3>
+      <p>Ghrelin, the hunger hormone, tends to rise more easily in cold conditions, and shorter daylight is linked to lower serotonin, which drives cravings for dense, calorie-rich food. That's a hormonal and mood-driven shift, not a sign of weak willpower.</p>
+      <h3>Should I just eat more to match the extra hunger?</h3>
+      <p>Not automatically. Recalculate your actual maintenance first, since reduced NEAT from less walking and fewer outdoor errands often cancels out or exceeds any real increase in cold-related energy expenditure. Eating to match hunger without checking the math is how winter weight gain happens.</p>
+      <h3>What's the single best macro adjustment for winter?</h3>
+      <p>Keep protein consistently high, especially at the meal where cravings hit hardest. It does more for satiety than any other macro and makes the stronger winter hunger signal easier to manage without white-knuckling through it.</p>
+
+      <p>If recalculating your targets for the season sounds like a hassle, MacroPlan does the math for you. <a href="https://macroplan.app/signup">Generate my free plan →</a> and get macro targets that actually reflect how much you're moving right now, not how much you were moving in July.</p>
+    `,
+    author: TEAM_AUTHOR,
+    authorBio: TEAM_BIO,
+    authorImage: TEAM_IMAGE,
+    date: 'December 16, 2026',
+    readTime: '7 min read',
+    image: 'https://images.unsplash.com/photo-1765250251997-daf44e3c0268?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MjU2MDR8MHwxfHNlYXJjaHwxfHx3aW50ZXIlMjBydW5uaW5nJTIwY29sZCUyMHdlYXRoZXIlMjB0cmFpbmluZ3xlbnwxfDB8fHwxNzk3NDIyMDMyfDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageCredit: 'Photo by Ryan Fleischer on Unsplash',
+    imageCreditUrl: 'https://unsplash.com/@flyshoot?utm_source=MacroPlan&utm_medium=referral',
+    category: 'Nutrition'
+  },
+  {
     slug: 'meal-prep-for-college-students-dorm-macros',
     title: 'Meal Prep for College Students: Hitting Your Macros With Just a Dorm Fridge and Microwave',
     seoTitle: 'Meal Prep for College Students: Dorm Macro Guide',
