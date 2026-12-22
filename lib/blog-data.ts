@@ -24,6 +24,63 @@ const TEAM_IMAGE =
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'new-years-resolution-diets-for-lifters-why-most-fail-by-february',
+    title: "New Year's Resolution Diets for Lifters: Why Most Fail by February",
+    seoTitle: "New Year's Resolution Diets: Why Lifters Quit by Feb",
+    excerpt: "Most January diet plans are dead by the second week of February, and it usually isn't a willpower problem. Here's why resolution dieting falls apart for lifters specifically, and what to build instead.",
+    content: `
+      <p>Every gym in the country fills up the first week of January and thins back out by the middle of February. The pattern is so reliable that commercial gyms budget for it, and most lifters have watched it happen at least once from the inside, either as the person who disappeared or as the one left wondering where everyone went. The usual explanation is that people lack discipline. The more accurate explanation is that most New Year's resolution diets are built to fail from day one, and the mechanism is almost always the same regardless of which specific plan someone picked.</p>
+
+      <p>A resolution diet typically starts with a number that's too aggressive, a timeline that's too short, and macros that were never actually calculated, just guessed at from whatever worked for someone else on the internet. That combination produces fast early progress, a hard stall around week four or five, and a collapse once the holiday motivation that started the whole thing has worn off. None of that is a character flaw. It's a predictable outcome of starting a cut without the numbers to support it.</p>
+
+      <h2>The January Pattern, and Why It's So Predictable</h2>
+      <p>Resolution dieting almost always starts with motivation instead of math. Someone decides on January 1st that this is the year, picks a calorie number that sounds aggressive enough to matter, usually a deep deficit with protein as an afterthought, and runs on willpower for the first few weeks while motivation is still high. That works, briefly, because motivation is a real and powerful short-term resource. The problem is that motivation decays on its own schedule, usually faster than body weight changes, and by the time the scale has only moved a few pounds, the willpower that was covering for the lack of a real plan has already started to run out.</p>
+      <p>Training makes the collapse worse, not better, if the deficit was set without thinking about recovery. A lifter cutting hard while still trying to hit the same volume and intensity as a maintenance phase is asking the body to do two contradictory things at once, build or maintain muscle while running a large energy shortfall, and protein intake that was never deliberately calculated is usually the first casualty. Once sessions start feeling flat and the mirror isn't moving as fast as the scale promised it would, quitting starts to look like the rational choice rather than the failure.</p>
+
+      <h2>Crash Macros vs. Macros That Actually Hold</h2>
+      <p>The single biggest difference between a resolution diet that survives February and one that doesn't is whether the deficit was sized to the person or borrowed from somewhere else. A deficit of 500 to 750 calories a day, paired with protein around 1.6 to 2.2 g per kg of bodyweight (0.7 to 1 g per lb), is sustainable for most lifters for months. A deficit of 1,000+ calories with protein as an afterthought might produce a faster number on the scale in week one, largely water and glycogen, but it also produces the hunger, fatigue, and training quality drop-off that makes week five unbearable. Our <a href="/blog/bulking-vs-cutting-vs-recomp">guide to bulking, cutting, and recomp</a> walks through how to pick the right phase and deficit size for where someone actually is, rather than defaulting to the most aggressive number that sounds impressive on January 1st.</p>
+      <p>The other piece almost every resolution diet skips is knowing actual maintenance calories before cutting from them. Guessing at a starting number, then cutting from the guess, compounds the error. Our <a href="/blog/how-to-calculate-your-tdee-as-a-lifter">guide to calculating TDEE as a lifter</a> covers how to get a real baseline first, which matters more in January than almost any other month, since holiday eating and reduced winter activity have usually shifted the real number anyway.</p>
+
+      <h2>Build in the Stall Before It Happens</h2>
+      <p>Progress on a cut is never linear, and a resolution diet that treats every plateau as proof the plan failed is set up to quit the moment biology does what biology always does. Weight loss slows or stops for stretches even when adherence is perfect, usually from water retention, sodium, or a training cycle change, and a lifter who doesn't expect that will read a flat week as a sign to either go more extreme or give up entirely. Our <a href="/blog/weight-loss-plateau-how-to-break-it">breakdown of weight loss plateaus</a> covers why these stalls happen and how to tell a real plateau from normal week-to-week noise, which is worth reading before starting a cut, not after getting discouraged by one.</p>
+      <p>Planning a deliberate diet break into the calendar from the start also does more to prevent a February collapse than almost any other single change. A week or two at maintenance, every eight to twelve weeks, lets hormones and energy levels reset before the deficit grinds someone down, and it removes the all-or-nothing framing that makes one bad week feel like the end of the attempt. Our <a href="/blog/diet-breaks-and-refeeds-for-lifters">guide to diet breaks and refeeds</a> covers how to structure one without losing progress.</p>
+
+      <p>A short list of what separates a resolution diet that's still running in March from one that's already dead:</p>
+      <ul>
+        <li>A deficit sized from real TDEE, not a round number that sounded motivating on January 1st</li>
+        <li>Protein locked in from day one, since it's the macro doing the most work to protect training and appetite</li>
+        <li>A planned diet break on the calendar before it's needed, not improvised after burnout has already set in</li>
+      </ul>
+
+      <blockquote>A resolution diet survives February for the same reason any other diet does: the numbers were right for the person running it, not borrowed from someone else's transformation post.</blockquote>
+
+      <h2>The Part No One Puts in the January Post</h2>
+      <p>None of this means ambition is the problem. Wanting real change at the start of a new year is a fine reason to start a cut or a lean bulk. The failure point is almost never the goal, it's the gap between the goal and a plan specific enough to survive contact with an actual week: a bad night of sleep, a work trip, a training session that doesn't go well. A plan that only works when everything goes perfectly isn't really a plan, and resolution diets are disproportionately built that way because they're started on adrenaline rather than numbers. If weight loss has stalled specifically and adherence has been solid, it's worth checking whether <a href="/blog/reverse-dieting-after-a-cut">a reverse diet</a> is the better move before cutting harder, since more restriction is rarely the answer to a deficit that's already too aggressive.</p>
+      <p>If the deficit, protein target, and training split were set correctly from the start, there's nothing magic about January that makes it harder to sustain than any other month. The month isn't the problem. The lack of a calculated starting point is, and that's fixable before the first workout of the year, not after the fourth missed one. If doing that math by hand isn't appealing, MacroPlan generates training day and rest day targets from your actual numbers in a few seconds. <a href="https://macroplan.app">Try MacroPlan</a> before setting a resolution number out of thin air.</p>
+
+      <h2>FAQ</h2>
+      <h3>Why do most New Year's diets fail specifically by February?</h3>
+      <p>Motivation from the new year typically runs out around four to six weeks in, right when an overly aggressive deficit starts producing fatigue, hunger, and a stalled scale. Without real macro targets set from actual TDEE, there's nothing left to carry the plan once motivation fades.</p>
+      <h3>How aggressive should a January cut actually be?</h3>
+      <p>A deficit of 500 to 750 calories a day is sustainable for most lifters for months, while protein stays around 1.6 to 2.2 g per kg (0.7 to 1 g per lb) of bodyweight. Deeper deficits can work short term but usually cost training quality and adherence within a few weeks.</p>
+      <h3>Is it bad to set an ambitious resolution goal?</h3>
+      <p>No, the goal itself is rarely the issue. The problem is starting from a guessed number instead of a calculated one, and not planning for the inevitable stall or bad week that would otherwise feel like a reason to quit.</p>
+      <h3>Should I plan a diet break even if I'm just starting?</h3>
+      <p>Yes. Scheduling a maintenance week every eight to twelve weeks before burnout hits keeps a cut running longer than trying to push straight through for months on willpower alone.</p>
+
+      <p>Ready to start the year with numbers instead of a guess? <a href="https://macroplan.app/signup">Generate your free plan →</a> and get a macro target built around your actual TDEE, not a round number from a resolution post.</p>
+    `,
+    author: TEAM_AUTHOR,
+    authorBio: TEAM_BIO,
+    authorImage: TEAM_IMAGE,
+    date: 'December 22, 2026',
+    readTime: '7 min read',
+    image: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MjU2MDR8MHwxfHNlYXJjaHwxfHxneW0lMjBuZXclMjB5ZWFyJTIwcmVzb2x1dGlvbiUyMHdvcmtvdXR8ZW58MXwwfHx8MTc5Nzk1NTA5OHww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageCredit: 'Photo by Danielle Cerullo on Unsplash',
+    imageCreditUrl: 'https://unsplash.com/@dncerullo?utm_source=MacroPlan&utm_medium=referral',
+    category: 'Nutrition'
+  },
+  {
     slug: 'winter-cold-weather-appetite-macros-for-lifters',
     title: 'Why Winter Makes You Hungrier (And How to Keep Your Macros Under Control)',
     seoTitle: 'Winter Appetite and Macros: A Lifter\'s Guide',
