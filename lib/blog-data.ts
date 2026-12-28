@@ -24,6 +24,62 @@ const TEAM_IMAGE =
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'macro-targets-by-bodyweight-quick-reference',
+    title: 'Macro Targets by Bodyweight: A Quick-Reference Guide for Lifters',
+    seoTitle: 'Macro Targets by Bodyweight: Quick-Reference Guide',
+    excerpt: "Skip the spreadsheet. Here's a fast lookup for protein, carbs, and fat by bodyweight across a cut, maintenance, and a lean bulk, plus how to adjust the numbers for your own training.",
+    content: `
+      <p>Most macro advice makes you do math before it tells you anything useful. This page skips that step. Below are protein, carb, and fat ranges banded by bodyweight, split across a cut, maintenance, and a lean bulk, so you can find your number in a few seconds and come back to this page whenever your weight or your goal changes.</p>
+
+      <p>These ranges come from the same research used to build MacroPlan's own calculator: protein scaled to bodyweight (the most reliable input across goals), carbs and fat adjusted to the calorie target each goal implies. They're starting points, not prescriptions. Training volume, body fat percentage, and how your body responds over a few weeks will still move the final number, but these ranges will get you within striking distance on day one.</p>
+
+      <h2>Protein by Bodyweight</h2>
+      <p><strong>Protein</strong> is the one macro that barely changes across goals. Whether you're cutting, maintaining, or bulking, the research consistently lands in the same window: about 1.6 to 2.2 g per kg of bodyweight (0.7 to 1 g per lb), with the higher end favored during a cut, when extra protein helps protect lean mass against the deficit. Use this table to find your range, then pick a number toward the top of it if you're cutting and the middle of it otherwise.</p>
+      <ul>
+        <li><strong>125 lb (57 kg):</strong> roughly 90 to 125 g protein per day</li>
+        <li><strong>150 lb (68 kg):</strong> roughly 105 to 150 g protein per day</li>
+        <li><strong>175 lb (79 kg):</strong> roughly 125 to 175 g protein per day</li>
+        <li><strong>200 lb (91 kg):</strong> roughly 140 to 200 g protein per day</li>
+        <li><strong>225 lb (102 kg):</strong> roughly 160 to 225 g protein per day</li>
+        <li><strong>250 lb (113 kg):</strong> roughly 175 to 250 g protein per day</li>
+      </ul>
+      <p>Heavier lifters, especially those carrying more body fat, should lean toward lean body mass rather than total bodyweight when estimating protein, since fat tissue doesn't need the same protein support that muscle does. If you're well above average body fat, the low end of your bracket, or slightly below it, is usually more realistic than the high end. Our <a href="/blog/decoding-macros">guide to decoding macros</a> covers how to calculate your ratio in more depth if a quick table isn't precise enough for where you are right now.</p>
+
+      <h2>Carbs and Fat: Filling in the Rest of the Split</h2>
+      <p>Once protein is set, carbs and fat split the remaining calories, and that split depends entirely on your goal and your total calorie target, which this table can't know on its own. On a cut, fat typically holds around 0.3 to 0.4 g per lb of bodyweight to protect hormone production, with carbs filling whatever calories are left after protein and fat are accounted for. On a lean bulk, fat can sit a little lower as a percentage of calories, since the extra calories are better spent on carbs to fuel training volume and recovery. Maintenance usually sits in between, with fat around 0.35 g per lb and carbs covering the rest.</p>
+      <p>The reason this page gives ranges instead of a single locked split is that carbs and fat tolerance genuinely varies by person and by training style. A lifter doing high-volume hypertrophy work tends to feel and perform better with carbs pushed higher, while someone doing lower-frequency strength work often does fine with a flatter split. Neither is more correct; both will hit the same protein target and the same calorie total, just distributed differently. If you haven't nailed down your actual calorie target yet, that's the number this whole table hangs off, and our <a href="/blog/how-to-calculate-your-tdee-as-a-lifter">guide to calculating your TDEE as a lifter</a> walks through getting a real baseline instead of guessing.</p>
+
+      <h2>Training Day vs. Rest Day Adjustments</h2>
+      <p>None of the ranges above account for the difference between a day you train and a day you don't, and for a lot of lifters that difference matters more than the headline protein number does. Protein stays essentially flat across both, since muscle repair runs around the clock rather than only on lifting days, but carbs are the macro worth shifting. A training day benefits from carbs pushed toward the top of your range to fuel the session and support recovery afterward, while a rest day can drop carbs slightly and let fat pick up the difference, since the body isn't refilling glycogen for an upcoming workout.</p>
+      <p>This is a bigger adjustment for someone training five or six days a week than for someone training two or three, simply because there's less contrast between a "training day" and a "rest day" when almost every day involves some training. If body recomposition, rather than a straight cut or bulk, is the actual goal, the gap between training and rest day targets tends to matter even more, and it's worth reading our <a href="/blog/bulking-vs-cutting-vs-recomp">comparison of bulking, cutting, and recomp</a> before locking in a single flat number for every day of the week.</p>
+
+      <blockquote>A quick-reference table gets you in the right range fast. It doesn't replace a number built from your actual bodyweight, training schedule, and how your body responds over a few weeks.</blockquote>
+
+      <p>Treat everything above as a starting line, not a finish line. Weigh in consistently, track how training feels, and nudge the numbers every few weeks based on what's actually happening rather than sticking rigidly to a table built for the average case. If recalculating by hand every time your weight or goal shifts sounds tedious, <a href="https://macroplan.app">MacroPlan</a> generates training day and rest day targets from your real numbers in a few seconds, then builds a batch-cook plan around them.</p>
+
+      <h2>FAQ</h2>
+      <h3>How much protein should I eat per pound of bodyweight?</h3>
+      <p>Most lifters do well with 0.7 to 1 g of protein per lb of bodyweight (1.6 to 2.2 g per kg), leaning toward the higher end during a cut and the middle of that range during maintenance or a lean bulk.</p>
+      <h3>Should I use my current bodyweight or my goal bodyweight to calculate macros?</h3>
+      <p>Use your current bodyweight, or an estimate of lean body mass if you're carrying significantly more body fat than average. Goal bodyweight produces a protein target that's too high for where your body actually is right now.</p>
+      <h3>Do carbs and fat matter as much as protein?</h3>
+      <p>They matter for performance, recovery, and sustainability, but the research is far less strict about an exact ratio. Protein has the tightest evidence-backed range; carbs and fat have more room to be adjusted to what you can actually stick to and how you feel during training.</p>
+      <h3>Why do training days and rest days need different targets?</h3>
+      <p>Carb needs shift with training volume since carbs fuel the session and refill glycogen afterward, while protein stays flat because muscle repair happens continuously, not just on lifting days.</p>
+
+      <p>Ready to stop guessing? <a href="https://macroplan.app/signup">Generate your first meal plan free →</a> and get a macro split and batch-cook plan built around your actual bodyweight and training schedule.</p>
+    `,
+    author: TEAM_AUTHOR,
+    authorBio: TEAM_BIO,
+    authorImage: TEAM_IMAGE,
+    date: 'December 28, 2026',
+    readTime: '6 min read',
+    image: 'https://images.unsplash.com/photo-1785828192082-9c0fb2275987?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MjU2MDR8MHwxfHNlYXJjaHw1fHx3ZWlnaGluZyUyMG1lYWwlMjBwcmVwJTIwY29udGFpbmVycyUyMHByb3RlaW58ZW58MXwwfHx8MTc5ODQ2NTk1Nnww&ixlib=rb-4.1.0&q=80&w=1080',
+    imageCredit: 'Photo by Ed Us on Unsplash',
+    imageCreditUrl: 'https://unsplash.com/@edussaurus?utm_source=MacroPlan&utm_medium=referral',
+    category: 'Nutrition'
+  },
+  {
     slug: 'new-years-resolution-diets-for-lifters-why-most-fail-by-february',
     title: "New Year's Resolution Diets for Lifters: Why Most Fail by February",
     seoTitle: "New Year's Resolution Diets: Why Lifters Quit by Feb",
