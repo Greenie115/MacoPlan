@@ -24,6 +24,60 @@ const TEAM_IMAGE =
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'more-protein-wont-build-more-muscle-study',
+    title: "Eating More Protein Than You Need Won't Build More Muscle",
+    seoTitle: "More Protein Won't Build More Muscle, Study Finds",
+    excerpt: "A new trial had people who were already hitting their protein target eat 20% more for a month. Most of the apparent lean mass gain disappeared once researchers accounted for water. Here's what that actually means for your macros.",
+    content: `
+      <p>A small trial published in the <em>Journal of the International Society of Sports Nutrition</em> just tested something a lot of lifters already assume: that once you're hitting a solid protein number, eating even more of it can only help. Researchers took people who were already consuming adequate protein and had them eat 20% more for four weeks. The headline result sounds like a win for the "more is better" crowd. The fine print says something closer to the opposite.</p>
+
+      <p>Only 35 of the people enrolled actually completed the trial and made it into the final analysis, which is a small sample for drawing firm conclusions either way. There did appear to be some gain in lean mass on the higher-protein diet. But the researchers were upfront that a chunk of that apparent gain could be explained by the body holding more water rather than building new muscle tissue, and they flagged that a real test of the question would need supervised, progressive resistance training and DXA scans to separate actual muscle from everything else lean mass measurements pick up.</p>
+
+      <h2>What the Study Actually Measured</h2>
+      <p>This wasn't a trial of people who were under-eating protein and then corrected course. The participants started the study already consuming a reasonable amount, which is the detail that matters most here. The question wasn't "does protein help?" It was "does more protein help once you're already past the point where protein is the limiting factor?" That's a different and much harder question to answer cleanly, and it's exactly the question most lifters who are already tracking macros actually care about.</p>
+      <p>Four weeks is also a short window for anything resembling real muscle growth to show up reliably on a body composition scan, especially without a controlled, supervised training program built into the protocol. Lean mass as measured by most body composition methods includes water, glycogen stores, and other non-muscle tissue, not just contractile protein. A diet change that shifts fluid balance can move the number on a scan without a single new muscle fiber being built, and that's precisely the confound the study's own authors pointed to.</p>
+
+      <h2>Why This Isn't Surprising If You've Read the Rest of the Research</h2>
+      <p>This fits a pattern that shows up across the protein literature. Our <a href="/blog/how-much-protein-to-build-muscle">guide to how much protein you actually need to build muscle</a> covers the research showing that gains from increasing protein intake taper off once you're in the 1.6 to 2.2 g per kg (0.7 to 1 g per lb) range that most lifters should already be targeting. Past that window, the body isn't short on amino acids for muscle repair anymore, so throwing more at it doesn't speed anything up. It's the same logic behind the finding in our <a href="/blog/protein-per-meal-ceiling">piece on the protein-per-meal ceiling</a>: there's a point past which more protein in one sitting, or more protein in one day, stops being the lever that moves the needle.</p>
+      <p>None of this means protein doesn't matter. It means protein has a point of diminishing returns, the same way every other input to muscle growth does. Training volume has a point past which more sets stop producing more growth and just produce more fatigue. Calories have a point past which a bigger surplus adds mostly fat instead of muscle. Protein is no different, and a single small trial confirming that isn't a reason to rethink your whole approach. It's a reason to stop treating "more protein" as a free, risk-free lever once your number is already set.</p>
+
+      <h2>Where the Effort Is Actually Worth Spending</h2>
+      <p>If you're already eating 1.6 g per kg or more and tracking it consistently, the marginal gram of protein above that isn't where your next bit of progress is going to come from. It's going to come from the things that are harder to track and easier to let slide:</p>
+      <ul>
+        <li>Training consistency: showing up for the planned sessions, not just hitting a number on paper</li>
+        <li>Calorie balance over weeks, not days, since a single high or low day barely moves anything</li>
+        <li>Sleep and recovery, which our <a href="/blog/sleep-recovery-and-macros-for-lifters">piece on sleep and macros</a> covers in more detail, since poor recovery blunts the return on everything else you're doing right</li>
+      </ul>
+      <p>A lean bulk built around consistent training and a modest surplus will out-perform a maintenance diet with an inflated protein number every time, which is the whole premise behind our <a href="/blog/lean-bulk-guide-gain-muscle-without-fat">lean bulk guide</a>. Protein is a necessary input, not the whole equation.</p>
+
+      <blockquote>Protein has a ceiling. Past the point where you're already hitting 1.6 to 2.2 g per kg, more of it stops being the thing standing between you and your next bit of progress.</blockquote>
+
+      <h2>What This Means for Your Macros</h2>
+      <p>Practically, this is good news. It means you don't need to keep nudging protein upward "just in case" every time you reassess your numbers, which frees up calories for carbs and fat instead, the macros that actually fuel training volume and recovery. If your current split already lands in the 1.6 to 2.2 g per kg range, the study is a reason to leave it there with confidence rather than second-guess it. If you haven't actually set a real number yet and are just estimating, that's the thing worth fixing before anything else. MacroPlan calculates a training day and rest day protein target from your real bodyweight and training frequency, then builds the rest of the split and a batch-cook plan around it, so the number isn't a guess you have to keep re-checking against the latest headline. <a href="https://macroplan.app">Give it a try</a> if you're still estimating.</p>
+
+      <h2>FAQ</h2>
+      <h3>Does this mean high-protein diets don't work?</h3>
+      <p>No. The research is consistent that protein in the 1.6 to 2.2 g per kg (0.7 to 1 g per lb) range supports muscle growth and retention better than lower intakes. This study is about what happens once you're already in or above that range, not about whether protein matters at all.</p>
+      <h3>Was the lean mass gain in the study real muscle?</h3>
+      <p>The researchers themselves said it's unclear. Some of the apparent gain could reflect increased body water rather than new muscle tissue, and the study didn't include the supervised resistance training or DXA scans that would be needed to confirm actual muscle growth.</p>
+      <h3>Should I lower my protein intake based on this study?</h3>
+      <p>Not necessarily. If your current intake sits in the well-supported 1.6 to 2.2 g per kg range, there's no reason to cut it. The takeaway is to stop pushing it higher than that range expecting extra returns, not to drop below it.</p>
+      <h3>What should I focus on instead of adding more protein?</h3>
+      <p>Training consistency, hitting your overall calorie target across the week, and recovery, including sleep, tend to have more room for improvement than protein once your number is already in a solid range.</p>
+
+      <p>Ready to stop guessing at your numbers? <a href="https://macroplan.app/signup">Generate your first meal plan free →</a> and get a protein target built from your actual bodyweight and training schedule, not a headline.</p>
+    `,
+    author: TEAM_AUTHOR,
+    authorBio: TEAM_BIO,
+    authorImage: TEAM_IMAGE,
+    date: 'December 30, 2026',
+    readTime: '6 min read',
+    image: 'https://images.unsplash.com/photo-1774935989989-922da81ad1bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MjU2MDR8MHwxfHNlYXJjaHwyfHxwcm90ZWluJTIwc2hha2UlMjBzY29vcCUyMHBvd2RlcnxlbnwxfDB8fHwxNzk4NjMzMzQ0fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    imageCredit: 'Photo by Alex Saks on Unsplash',
+    imageCreditUrl: 'https://unsplash.com/@alexsaks?utm_source=MacroPlan&utm_medium=referral',
+    category: 'Nutrition'
+  },
+  {
     slug: 'macro-targets-by-bodyweight-quick-reference',
     title: 'Macro Targets by Bodyweight: A Quick-Reference Guide for Lifters',
     seoTitle: 'Macro Targets by Bodyweight: Quick-Reference Guide',
